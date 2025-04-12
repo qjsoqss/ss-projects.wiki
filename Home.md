@@ -16,7 +16,7 @@ The system consists of several key components:
 - [Log Collection System](./Log-Collection-System)
 - [Web Interface](./Web-Interface)
 - [Docker Environment](./Docker-Environment)
-- [Scripts and Automation](./Scripts-and-Automation)
+- [Scripts and Automation](./Scripts)
 
 ## Getting Started
 
