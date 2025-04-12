@@ -17,7 +17,3 @@ The system consists of several key components:
 - [Web Interface](./Web-Interface)
 - [Docker Environment](./Docker-Environment)
 - [Scripts and Automation](./Scripts)
-
-## Getting Started
-
-To get started with the system, see the [Installation Guide](./Installation-Guide) and [User Guide](./User-Guide).
